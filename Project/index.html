@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Shopping List Budget</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+  <img src="https://cdn-icons-png.flaticon.com/512/263/263142.png" class="header-img">
+
+  <h1>🛒 Shopping List</h1>
+
+  <button id="toggleMode">🌙 Dark Mode</button>
+
+  <h2>Total Belanja: Rp <span id="total">0</span></h2>
+
+  <!-- Budget -->
+  <div class="form-group">
+    <label>💰 Budget Maksimal</label>
+    <input type="text" id="budget" placeholder="Contoh: 100.000">
+  </div>
+
+  <p id="warning"></p>
+
+  <!-- Form -->
+  <form id="form">
+
+    <div class="form-group">
+      <label>🛍️ Nama Barang</label>
+      <input type="text" id="name">
+    </div>
+
+    <div class="form-group">
+      <label>💵 Harga</label>
+      <input type="text" id="amount">
+    </div>
+
+    <div class="form-group">
+      <label>📂 Kategori</label>
+      <select id="category">
+        <option value="">Pilih kategori</option>
+        <option value="Makanan">🍔 Makanan</option>
+        <option value="Kebutuhan">🧴 Kebutuhan</option>
+        <option value="Lainnya">📦 Lainnya</option>
+        <option value="custom">➕ Custom</option>
+      </select>
+    </div>
+
+    <!-- Custom -->
+    <div class="form-group" id="customCategoryGroup" style="display:none;">
+      <label>✏️ Kategori Custom</label>
+      <input type="text" id="customCategory">
+    </div>
+
+    <button type="submit">Tambah</button>
+  </form>
+
+  <ul id="list"></ul>
+
+  <canvas id="chart"></canvas>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

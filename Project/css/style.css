@@ -1,0 +1,79 @@
+body {
+  font-family: Arial;
+  background: #eef2f7;
+  margin: 0;
+  transition: 0.3s;
+}
+
+.container {
+  max-width: 420px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.header-img {
+  width: 60px;
+  display: block;
+  margin: auto;
+}
+
+h1, h2 {
+  text-align: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+input, select, button {
+  padding: 10px;
+  border-radius: 6px;
+}
+
+button {
+  background: #007bff;
+  color: white;
+  border: none;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+  max-height: 180px;
+  overflow-y: auto;
+}
+
+li {
+  background: #eee;
+  margin: 5px 0;
+  padding: 10px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.delete {
+  background: red;
+  color: white;
+}
+
+/* Budget */
+.over-budget { color: red; }
+.safe { color: green; }
+
+/* Dark Mode */
+body.dark {
+  background: #121212;
+  color: white;
+}
+body.dark .container { background: #1e1e1e; }
+body.dark li { background: #2c2c2c; }
+body.dark input, body.dark select { background: #333; color: white; }
